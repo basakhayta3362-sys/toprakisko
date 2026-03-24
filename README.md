@@ -1,0 +1,2 @@
+# toprakisko
+elifiçin
